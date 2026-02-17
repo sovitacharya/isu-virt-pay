@@ -18,8 +18,8 @@ Build a **transaction processing API** for iSupayX, a payment gateway that handl
 
 ## Technology Stack
 - ✅ **VS Code** - You must install and use VS Code and their plugins
-- ✅ **Elixir 1.14+** - Programming Language
-- ✅ **Phoenix Framework** - API-only mode
+- ✅ **Java 21** - Programming Language
+- ✅ **Spring Boot** - Framework
 - ✅ **SQLite** - Database (via ecto)
 - ✅  **Ecto** - for DB Simulation
 - ✅ **Git** - Version control with incremental commits
@@ -173,7 +173,7 @@ Create `decision_log.md` with these sections:
 [Your findings from Document Analysis]
 
 ## Architecture Decisions
-[Why Phoenix? Module structure? Data structure choices?]
+[Why SpringBoot? Module structure? Data structure choices?]
 
 ## What I Would Do Differently
 [Honest reflection with more time]
@@ -184,25 +184,11 @@ Create `decision_log.md` with these sections:
 
 ---
 
-## Testing Your Code
-
-**We provide a test suite:** `isupayx_assessment_test.exs`
-
-```bash
-# Copy to your project
-cp isupayx_assessment_test.exs test/
-
-# Run tests
-mix test test/isupayx_assessment_test.exs
-
-# Initially: Many failures (expected)
-# Goal: Pass 70%+ of tests
-```
 
 
 ## 🚫 Guardrails
 
-- ❌ Languages other than Elixir for core implementation
+- ❌ Languages other than Java for core implementation
 - ❌ Heavy infrastructure (Redis, Postgres, RabbitMQ)
 - ❌ Copying entire solutions without understanding
 - ❌ Not documenting your decision log
@@ -215,29 +201,6 @@ mix test test/isupayx_assessment_test.exs
 - ✅ Making reasonable assumptions (document them!)
 - ✅ Incomplete features with good documentation
 
----
-
-## 🏁 Getting Started
-
-```bash
-
-# Verify
-elixir --version
-
-# Install Phoenix
-mix archive.install hex phx_new
-
-# Create project
-mix phx.new isupayx --no-html --no-assets --database sqlite3
-cd isupayx
-mix deps.get
-mix ecto.create
-
-# Start server
-mix phx.server
-```
-
----
 
 ## Good Luck! 🚀
 
